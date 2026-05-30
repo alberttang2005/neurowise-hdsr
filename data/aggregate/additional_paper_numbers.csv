@@ -1,0 +1,10 @@
+category,statistic,value,context
+demographics,age_mean,31.27,"All participants, N=30"
+demographics,age_sd,7.14,"All participants, N=30"
+reliability,cronbach_alpha_deficit_pre,0.84,"Deficit-framing 2-item composite, pre-test"
+figure2,nw_pre_deficit_mean,4.77,"Figure 2, NW pre"
+figure2,nw_post_deficit_mean,4.13,"Figure 2, NW post"
+figure2,bl_pre_deficit_mean,4.33,"Figure 2, BL pre"
+figure2,bl_post_deficit_mean,4.63,"Figure 2, BL post"
+exploratory,ca_flexibility_wilcoxon_W,9.0,"Wilcoxon signed-rank, ca_flexibility pre vs post, NW only"
+exploratory,ca_flexibility_wilcoxon_p,0.026,"Wilcoxon signed-rank p, NW only"

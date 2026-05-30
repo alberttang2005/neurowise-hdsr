@@ -1,0 +1,10 @@
+measure,mean,sd,median,iqr,percent_ge_5,percent_label
+Paid attention to Stress Bar,6.27,1.39,7.0,6.0 to 7.0,93,high/favorable
+Read Interpreter explanations,6.0,1.69,7.0,5.5 to 7.0,87,high/favorable
+Adjusted based on Coach,5.6,1.64,6.0,4.5 to 7.0,73,high/favorable
+Stress Bar helpful,6.0,0.85,6.0,6.0 to 6.5,93,high/favorable
+Interpreter helpful,6.27,0.8,6.0,6.0 to 7.0,100,high/favorable
+Coach helpful,5.93,0.96,6.0,5.0 to 7.0,93,high/favorable
+Overall NeuroWise helpfulness,6.6,0.63,7.0,6.0 to 7.0,100,high/favorable
+Felt overwhelmed by extra feedback,3.0,2.17,2.0,1.5 to 5.0,27,high burden
+More helpful than generic chatbot,6.6,0.74,7.0,6.5 to 7.0,100,high/favorable

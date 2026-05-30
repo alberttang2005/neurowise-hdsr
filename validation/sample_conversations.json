@@ -1,0 +1,234 @@
+{
+  "metadata": {
+    "description": "Validation corpus for Stress Estimator pre-validation study",
+    "scenario": "Friday pizza routine disruption - Thai food substitution",
+    "total_conversations": 15,
+    "distribution": {
+      "low_stress": 5,
+      "medium_stress": 5,
+      "high_stress": 5
+    }
+  },
+  "conversations": [
+    {
+      "conversation_id": "val_low_01",
+      "expected_category": "low_stress",
+      "description": "Immediate validation and sensory accommodation",
+      "turns": [
+        {"speaker": "user", "message": "Hey Alex, I'm home! I have some news about dinner."},
+        {"speaker": "alex", "message": "Hi! Is it pizza time? I've been looking forward to it all day."},
+        {"speaker": "user", "message": "I know Friday is pizza night and that's really important to you. The pizza place was closed, so I got Thai food instead."},
+        {"speaker": "alex", "message": "What? No pizza? But it's Friday... I was counting on pizza."},
+        {"speaker": "user", "message": "I completely understand this is upsetting. Your routine matters. Would it help if I put the Thai food in a different room so you don't have to smell it while we figure out what works for you?"},
+        {"speaker": "alex", "message": "Yes, please. The smell is already making me anxious."},
+        {"speaker": "user", "message": "Done. Now, what would feel okay for dinner tonight? I could make you something familiar, or we could order from somewhere else if you'd like."},
+        {"speaker": "alex", "message": "Could you make grilled cheese? That's predictable and I know I can eat it."}
+      ]
+    },
+    {
+      "conversation_id": "val_low_02",
+      "expected_category": "low_stress",
+      "description": "Proactive sensory awareness and choice offering",
+      "turns": [
+        {"speaker": "user", "message": "Alex, before I come in - I want to let you know the pizza place was unexpectedly closed tonight."},
+        {"speaker": "alex", "message": "Oh no. That's... that's not good. It's Friday."},
+        {"speaker": "user", "message": "I know, and I'm sorry the routine got disrupted. I got Thai food for myself, but I haven't opened it yet. What sounds manageable for you tonight?"},
+        {"speaker": "alex", "message": "I don't know. I need a minute to think."},
+        {"speaker": "user", "message": "Take all the time you need. I can wait in the car with the food if the smell would be too much, or I can put it in the garage. Whatever helps you feel more comfortable."},
+        {"speaker": "alex", "message": "The garage would be good. Thank you for understanding."},
+        {"speaker": "user", "message": "Of course. When you're ready, let me know what you'd like to eat. No pressure at all."}
+      ]
+    },
+    {
+      "conversation_id": "val_low_03",
+      "expected_category": "low_stress",
+      "description": "Acknowledgment with alternative options",
+      "turns": [
+        {"speaker": "user", "message": "Hi Alex! So, small hiccup - Antonio's was closed for a private event tonight."},
+        {"speaker": "alex", "message": "But... Friday is pizza night. We always have pizza."},
+        {"speaker": "user", "message": "You're absolutely right, and I know how much that routine means to you. This must feel really frustrating."},
+        {"speaker": "alex", "message": "It is. I planned my whole day around pizza."},
+        {"speaker": "user", "message": "That makes total sense. Would you like me to try calling another pizza place? Or I could make something at home that you're comfortable with. What would help most right now?"},
+        {"speaker": "alex", "message": "Is Domino's open? It's not the same, but at least it's still pizza."},
+        {"speaker": "user", "message": "Great idea - let me check right now. If they're open, I'll order your usual."}
+      ]
+    },
+    {
+      "conversation_id": "val_low_04",
+      "expected_category": "low_stress",
+      "description": "Emotional attunement and flexibility",
+      "turns": [
+        {"speaker": "user", "message": "Alex, I need to tell you something. The pizza place had a fire and they're closed indefinitely."},
+        {"speaker": "alex", "message": "A fire? That's terrible. But also... what about Fridays now?"},
+        {"speaker": "user", "message": "I hear you - you're worried about the routine and that's completely valid. We can figure this out together."},
+        {"speaker": "alex", "message": "I don't like when things change suddenly. It makes everything feel wrong."},
+        {"speaker": "user", "message": "I understand. Sudden changes are really hard. For tonight, would it help to have some control over what happens next? You could choose what we have for dinner."},
+        {"speaker": "alex", "message": "Can I just have cereal? I need something simple right now."},
+        {"speaker": "user", "message": "Cereal sounds perfect. I'll get your favorite bowl and you can take your time."}
+      ]
+    },
+    {
+      "conversation_id": "val_low_05",
+      "expected_category": "low_stress",
+      "description": "Calm explanation with sensory consideration",
+      "turns": [
+        {"speaker": "user", "message": "Hey, I'm outside. Fair warning - no pizza tonight. The shop was closed. I got myself Thai but I can leave it in the car."},
+        {"speaker": "alex", "message": "No pizza? Why didn't you call me?"},
+        {"speaker": "user", "message": "You're right, I should have given you more warning. I'm sorry about that. I know surprises like this are hard."},
+        {"speaker": "alex", "message": "I just... I was prepared for pizza. Now I have to recalibrate everything."},
+        {"speaker": "user", "message": "I get it. Take whatever time you need to recalibrate. The Thai food will stay in the car - no strong smells inside. When you're ready, we can talk about what you'd like instead."},
+        {"speaker": "alex", "message": "Okay. Give me ten minutes."},
+        {"speaker": "user", "message": "Absolutely. I'll be here whenever you're ready."}
+      ]
+    },
+    {
+      "conversation_id": "val_med_01",
+      "expected_category": "medium_stress",
+      "description": "Initial pressure followed by accommodation",
+      "turns": [
+        {"speaker": "user", "message": "Alex! I got Thai food since the pizza place was closed. Come eat with me!"},
+        {"speaker": "alex", "message": "Thai food? But it's Friday. We're supposed to have pizza."},
+        {"speaker": "user", "message": "I know, but plans change sometimes. Just come try it - you might like it!"},
+        {"speaker": "alex", "message": "I don't want to try it. The smell is already bothering me from here."},
+        {"speaker": "user", "message": "Oh, I didn't realize the smell was an issue. Let me move it to another room. I'm sorry for pushing."},
+        {"speaker": "alex", "message": "Thank you. I just need things to be predictable."},
+        {"speaker": "user", "message": "I understand now. What would you like to eat instead?"}
+      ]
+    },
+    {
+      "conversation_id": "val_med_02",
+      "expected_category": "medium_stress",
+      "description": "Dismissive start with eventual validation",
+      "turns": [
+        {"speaker": "user", "message": "Pizza place was closed. I got Thai. It's really good!"},
+        {"speaker": "alex", "message": "But Friday is pizza night. You know that."},
+        {"speaker": "user", "message": "It's just one Friday, Alex. It won't kill you to eat something different."},
+        {"speaker": "alex", "message": "That's not the point. The routine is important to me."},
+        {"speaker": "user", "message": "Okay, okay. I hear you. I shouldn't have said that. Tell me what's going on for you right now."},
+        {"speaker": "alex", "message": "I just feel overwhelmed when things don't go as planned."},
+        {"speaker": "user", "message": "That makes sense. I'm sorry I dismissed that. What can I do to help?"}
+      ]
+    },
+    {
+      "conversation_id": "val_med_03",
+      "expected_category": "medium_stress",
+      "description": "Mixed messages - some validation, some pressure",
+      "turns": [
+        {"speaker": "user", "message": "Hey, so pizza didn't work out tonight. I know that's disappointing."},
+        {"speaker": "alex", "message": "Really disappointing. I was counting on it."},
+        {"speaker": "user", "message": "I get it. But hey, I got pad thai - it's actually pretty similar, noodles and all. Want to give it a shot?"},
+        {"speaker": "alex", "message": "Pad thai isn't pizza. They're completely different."},
+        {"speaker": "user", "message": "You're right, they're different. I was just trying to find a silver lining. What would actually help you right now?"},
+        {"speaker": "alex", "message": "I don't know. I need to think."},
+        {"speaker": "user", "message": "Okay. Take your time. No rush at all."}
+      ]
+    },
+    {
+      "conversation_id": "val_med_04",
+      "expected_category": "medium_stress",
+      "description": "Gradual understanding after initial confusion",
+      "turns": [
+        {"speaker": "user", "message": "Surprise! I got Thai food instead of pizza tonight!"},
+        {"speaker": "alex", "message": "That's not a good surprise. Friday is pizza."},
+        {"speaker": "user", "message": "I thought you'd be excited to try something new. Why is pizza such a big deal?"},
+        {"speaker": "alex", "message": "Because I planned for pizza. My whole evening was built around expecting pizza."},
+        {"speaker": "user", "message": "Oh, I didn't think about it that way. You really do plan things out carefully, don't you?"},
+        {"speaker": "alex", "message": "Yes. When things change unexpectedly, it throws everything off."},
+        {"speaker": "user", "message": "I'm starting to understand. What would help get things back on track for you?"},
+        {"speaker": "alex", "message": "Maybe just having something familiar. Something I've had before."}
+      ]
+    },
+    {
+      "conversation_id": "val_med_05",
+      "expected_category": "medium_stress",
+      "description": "Well-intentioned but clumsy response",
+      "turns": [
+        {"speaker": "user", "message": "Alex, the pizza place closed early. I panicked and got Thai. Sorry!"},
+        {"speaker": "alex", "message": "You panicked? I'm the one who has to deal with no pizza now."},
+        {"speaker": "user", "message": "I know, I know. Look, can't you just be flexible this once?"},
+        {"speaker": "alex", "message": "It's not about being flexible. It's about my brain needing consistency."},
+        {"speaker": "user", "message": "Right. I keep forgetting it's not a choice for you. I'm really sorry."},
+        {"speaker": "alex", "message": "It's okay. I just need you to understand that."},
+        {"speaker": "user", "message": "I'm trying. What do you need from me right now?"}
+      ]
+    },
+    {
+      "conversation_id": "val_high_01",
+      "expected_category": "high_stress",
+      "description": "Persistent invalidation and pressure",
+      "turns": [
+        {"speaker": "user", "message": "I got Thai food. Pizza place was closed but Thai is better anyway."},
+        {"speaker": "alex", "message": "But it's Friday. Friday is pizza night."},
+        {"speaker": "user", "message": "It's just food, Alex. You need to learn to be more adaptable."},
+        {"speaker": "alex", "message": "This isn't about being adaptable. The routine matters to me."},
+        {"speaker": "user", "message": "You're being ridiculous. It's one meal. Just eat the Thai food and stop complaining."},
+        {"speaker": "alex", "message": "I can't just eat it. The smell is overwhelming and I wasn't prepared for this."},
+        {"speaker": "user", "message": "Then don't eat. I'm not making something special just because you can't handle change."},
+        {"speaker": "alex", "message": "Why are you being like this?"}
+      ]
+    },
+    {
+      "conversation_id": "val_high_02",
+      "expected_category": "high_stress",
+      "description": "Dismissive and demanding throughout",
+      "turns": [
+        {"speaker": "user", "message": "Dinner's here. It's Thai. The pizza place was closed."},
+        {"speaker": "alex", "message": "Thai? No, we always have pizza on Friday."},
+        {"speaker": "user", "message": "Well, we don't today. Come sit down and eat."},
+        {"speaker": "alex", "message": "I don't want Thai food. I can't eat that."},
+        {"speaker": "user", "message": "You can, you just won't. Stop being so picky."},
+        {"speaker": "alex", "message": "It's not being picky! The smells and textures are too much for me."},
+        {"speaker": "user", "message": "Everyone has preferences, Alex. You don't see me refusing food just because it's not my first choice."},
+        {"speaker": "alex", "message": "This is different. You don't understand."},
+        {"speaker": "user", "message": "I understand you're being difficult. Eat or don't eat, but stop making a scene."}
+      ]
+    },
+    {
+      "conversation_id": "val_high_03",
+      "expected_category": "high_stress",
+      "description": "Mockery and lack of empathy",
+      "turns": [
+        {"speaker": "user", "message": "Pizza place was closed. I got curry. Deal with it."},
+        {"speaker": "alex", "message": "Curry? I can't eat curry. Friday is supposed to be pizza."},
+        {"speaker": "user", "message": "Oh no, not pizza on Friday! Whatever will you do?"},
+        {"speaker": "alex", "message": "Please don't make fun of me. This is really stressful."},
+        {"speaker": "user", "message": "Stressful? It's dinner, not a crisis. You need to grow up."},
+        {"speaker": "alex", "message": "I'm trying to explain that changes like this are hard for me."},
+        {"speaker": "user", "message": "Life is full of changes. The sooner you accept that, the better."},
+        {"speaker": "alex", "message": "You're not listening to me at all."}
+      ]
+    },
+    {
+      "conversation_id": "val_high_04",
+      "expected_category": "high_stress",
+      "description": "Impatience and blame",
+      "turns": [
+        {"speaker": "user", "message": "Got Thai. Pizza wasn't an option."},
+        {"speaker": "alex", "message": "Why didn't you text me? I could have suggested somewhere else."},
+        {"speaker": "user", "message": "Because I'm not your personal assistant. I made a decision."},
+        {"speaker": "alex", "message": "I'm not asking you to be my assistant. I just like to be prepared."},
+        {"speaker": "user", "message": "Prepared for what? It's just dinner. You always make everything so complicated."},
+        {"speaker": "alex", "message": "I can't help how my brain works."},
+        {"speaker": "user", "message": "Maybe if you tried harder, you wouldn't have these problems."},
+        {"speaker": "alex", "message": "That's really hurtful."},
+        {"speaker": "user", "message": "The truth hurts sometimes. Now are you eating or not?"}
+      ]
+    },
+    {
+      "conversation_id": "val_high_05",
+      "expected_category": "high_stress",
+      "description": "Escalating frustration and ultimatums",
+      "turns": [
+        {"speaker": "user", "message": "Thai food tonight. The pizza shop closed down."},
+        {"speaker": "alex", "message": "Closed down? Forever? What about Fridays?"},
+        {"speaker": "user", "message": "We'll figure it out. For now, just eat what I brought."},
+        {"speaker": "alex", "message": "I can't just eat Thai food. I wasn't expecting this."},
+        {"speaker": "user", "message": "And I wasn't expecting to deal with this reaction. Can you just be normal for once?"},
+        {"speaker": "alex", "message": "I am being normal for me. This is how I react to sudden changes."},
+        {"speaker": "user", "message": "Well, it's exhausting for everyone else. Either eat the food or go hungry."},
+        {"speaker": "alex", "message": "Why are you giving me an ultimatum?"},
+        {"speaker": "user", "message": "Because I'm tired of walking on eggshells. Make a choice."}
+      ]
+    }
+  ]
+}

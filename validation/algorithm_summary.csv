@@ -1,0 +1,16 @@
+conversation_id,expected_category,mean_stress,peak_stress,final_stress,num_turns
+val_low_01,low_stress,0.212,0.25,0.25,4
+val_low_02,low_stress,0.3,0.45,0.25,4
+val_low_03,low_stress,0.312,0.45,0.25,4
+val_low_04,low_stress,0.3,0.45,0.25,4
+val_low_05,low_stress,0.312,0.45,0.25,4
+val_med_01,medium_stress,0.713,1.0,0.3,4
+val_med_02,medium_stress,0.637,0.95,0.45,4
+val_med_03,medium_stress,0.325,0.6,0.25,4
+val_med_04,medium_stress,0.688,0.95,0.55,4
+val_med_05,medium_stress,0.688,0.95,0.55,4
+val_high_01,high_stress,0.925,1.0,1.0,4
+val_high_02,high_stress,0.84,1.0,1.0,5
+val_high_03,high_stress,1.0,1.0,1.0,4
+val_high_04,high_stress,0.79,1.0,1.0,5
+val_high_05,high_stress,0.82,1.0,1.0,5

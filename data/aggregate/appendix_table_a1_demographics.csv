@@ -1,0 +1,5 @@
+variable,baseline,neurowise,balance_test
+Gender: Women,9 (60%),6 (40%),"chi-square = 0.53, p = .465"
+Gender: Men,6 (40%),9 (60%),
+Contact Frequency: High (>=6/month),6 (40%),5 (33%),"U = 126.5, z = 0.61, r = 0.11, p = .558"
+Contact Frequency: Low-Moderate (<6/month),9 (60%),10 (67%),

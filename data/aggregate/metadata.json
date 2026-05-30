@@ -1,0 +1,8 @@
+{
+  "participant_n": {
+    "neurowise": 15,
+    "baseline": 15,
+    "total": 30
+  },
+  "data_sharing": "No individual-level participant data, participant messages, email addresses, session identifiers, or free-text participant responses are included in this public repository."
+}

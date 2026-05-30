@@ -1,0 +1,37 @@
+{
+  "status": "complete",
+  "analyses": {
+    "inter_rater_icc": {
+      "icc": 0.856,
+      "ci_lower": 0.774,
+      "ci_upper": 0.911
+    },
+    "algorithm_human_correlation": {
+      "pearson_r": 0.856,
+      "pearson_p": 0.0,
+      "spearman_r": 0.871,
+      "spearman_p": 0.0,
+      "n": 63
+    },
+    "discriminant_validity": {
+      "t_statistic": -14.75,
+      "p_value": 0.0,
+      "cohens_d": 9.329,
+      "effect_interpretation": "Large",
+      "low_stress_mean": 0.41,
+      "low_stress_sd": 0.089,
+      "high_stress_mean": 1.0,
+      "high_stress_sd": 0.0,
+      "n_low": 5,
+      "n_high": 5
+    }
+  },
+  "algorithm_data": {
+    "n_conversations": 15,
+    "n_turns": 63
+  },
+  "human_data": {
+    "n_raters": 2,
+    "n_ratings": 126
+  }
+}
